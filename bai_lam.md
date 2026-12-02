@@ -1,8 +1,8 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên:
-Mã sinh viên:
-Lớp:
+Họ tên: Trần Hữu Nhật
+Mã sinh viên: PTIT-HN-084
+Lớp: HN-KS24-CNTT1
 Repository: https://github.com/huunhat2006/KS24-CNTT1-TranHuuNhat-Devops-DGNL-002
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
